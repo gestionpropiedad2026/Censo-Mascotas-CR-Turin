@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://script.google.com/macros/s/AKfycbzlgGEuMzF2ptRZGuNl5u-kTjsg1FWWLtyzOM8xlJnp_UKkS9NikkdLhQOEHMlqIL0G/exec",
+      "destination": "https://script.google.com/macros/s/AKfycbyksIOqoPuM8d2W9R6g0Xi0hBJ5LvAiKp5Z7TiMzSlGCQqHsXx9C2NtMs9fmYOiI0lqgw/exec",
       "permanent": false
     }
   ]
